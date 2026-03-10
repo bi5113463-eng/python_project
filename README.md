@@ -1,5 +1,3 @@
-bking@bkingdeMacBook-Pro python_project % nano README.md
-bking@bkingdeMacBook-Pro python_project % git remote -vnano README.md
 error: unknown switch `n'
 usage: git remote [-v | --verbose]
    or: git remote add [-t <branch>] [-m <master>] [-f] [--tags | --no-tags] [--mirror=<fetch|push>] <name> <url>
@@ -16,4 +14,4 @@ usage: git remote [-v | --verbose]
    or: git remote set-url --delete <name> <url>
 
     -v, --[no-]verbose    be verbose; must be placed before a subcommand
-Bking Python Project
+# Bking Python Project
